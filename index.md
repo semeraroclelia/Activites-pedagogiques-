@@ -33,7 +33,7 @@ Les activités proposées permettent de découvrir différentes facettes du num�
 Une activité de recherche permettant aux élèves de découvrir et de comprendre le vocabulaire de base lié au numérique, tout en développant leur capacité à expliquer et reconnaître différents termes.
 
 📄 [Consulter le PDF](lienPDF)
-✏️ [Consulter la version modifiable](lienPDF)
+✏️ [Consulter la version modifiable](https://github.com/semeraroclelia/Activites-pedagogiques-/blob/main/Activité1.drawio)
 
 ### Activité 2 : Jeu des différences 
 
