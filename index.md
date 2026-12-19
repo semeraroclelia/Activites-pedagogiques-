@@ -43,7 +43,7 @@ Une activité de recherche permettant aux élèves de découvrir et de comprendr
 Une activité qui invite les élèves à développer leur esprit critique face au flux d'informations disponible sur Internet, faire une bonne recherche Internet et confronter des sources. 
 
 📄 [Consulter le PDF](https://github.com/semeraroclelia/Activites-pedagogiques-/blob/main/Activité2.drawio.pdf)
-✏️ [Consulter la version modifiable]()
+✏️ [Consulter la version modifiable](https://github.com/semeraroclelia/Activites-pedagogiques-/blob/main/Activité2.drawio)
 
 ### Activité 3 : Réalisation d'une vidéo pédagogique 
 
