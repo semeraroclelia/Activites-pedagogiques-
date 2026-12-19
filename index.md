@@ -53,7 +53,7 @@ Une activité qui invite les élèves à développer leur esprit critique face a
 Une activité de création numérique durant laquelle les élèves réalisent une vidéo pédagogique pour transmettre des informations de manière claire et créative.
 
 📄 [Consulter le PDF](lienPDF)
-✏️ [Consulter la version modifiable](lienPDF)
+✏️ [Consulter la version modifiable](https://github.com/semeraroclelia/Activites-pedagogiques-/blob/main/activité3.drawio)
 
 ### Activité 4 : Le tribunal 
 
