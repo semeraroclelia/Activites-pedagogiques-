@@ -8,7 +8,6 @@ Bienvenue sur **ma page internet**, un espace dédié aux activités pédagogiqu
 L'objectif est de permettre aux élèves de développer leurs compétences numériques à travers des activités variées, ludiques et interactives.
 
 
-
 ---
 
 ## 🎯 Les objectifs du site
