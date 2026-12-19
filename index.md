@@ -1,6 +1,6 @@
 
 
-# Activités pédagogiques :
+# Mes activités pédagogiques :
 ### Apprendre le numérique de manière ludique !
 
 Bienvenue sur **ma page internet**, un espace dédié aux activités pédagogiques numériques pour les élèves de la **5e primaire à la 3e secondaire**.
@@ -9,28 +9,60 @@ L'objectif est de permettre aux élèves de développer leurs compétences numé
 
 ---
 
+## 🎯 Les objectifs du site
+
+À travers les différentes activités, les élèves pourront :
+
+- Développer leur culture numérique.
+- Utiliser les outils numériques de manière responsable.
+- Développer leur esprit critique face aux informations en ligne.
+- Découvrir les bases de la programmation.
+- Créer et communiquer à l'aide du numérique.
+- Adopter des comportements sécurisés sur Internet.
+
 ## Découvrir les activités
 
-Les activités proposées permettent de découvrir différentes facettes du numérique :
+Les activités proposées permettent de découvrir différentes facettes du numérique.
 
-| Activité | Domaine | Niveau |
-|---|---|---|
-| Qui est l'imposteur ? | Compréhension et utilisation du vocabulaire de base | 1re secondaire |
-| Jeu des différences | Esprit critique et recherche Internet | 2ème secondaire |
-| Réalisation d'une vidéo pédagogique | Création de contenu | 5ème primaire |
-| Le tribunal | Sécurité numérique | 6ème primaire et 1er secondaire |
+### Activité 1 : Qui est l'imposteur ? 
 
----
+**Domaine :** Compréhension et utilisation du vocabulaire hardware, software et périphérique. 
+**Niveau :** 1re secondaire 
 
-## Les niveaux scolaires
+Une activité de recherche permettant aux élèves de découvrir et de comprendre le vocabulaire de base lié au numérique, tout en développant leur capacité à expliquer et reconnaître différents termes.
 
-Les activités sont destinées aux élèves de :
+📄 [Consulter le PDF](lienPDF)
+✏️ [Consulter la version modifiable](lienPDF)
 
-- **5e primaire**
-- **6e primaire**
-- **1re secondaire**
-- **2e secondaire**
-- **3e secondaire**
+### Activité 2 : Jeu des différences 
+
+**Domaine :** Esprit critique et recherche Internet 
+**Niveau :** 2e secondaire 
+
+Une activité qui invite les élèves à développer leur esprit critique face au flux d'informations disponible sur Internet, faire une bonne recherche Internet et confronter des sources. 
+
+📄 [Consulter le PDF](lienPDF)
+✏️ [Consulter la version modifiable](lienPDF)
+
+### Activité 3 : Réalisation d'une vidéo pédagogique 
+
+**Domaine :** Création de contenu (vidéo)
+**Niveau :** 5e primaire 
+
+Une activité de création numérique durant laquelle les élèves réalisent une vidéo pédagogique pour transmettre des informations de manière claire et créative.
+
+📄 [Consulter le PDF](lienPDF)
+✏️ [Consulter la version modifiable](lienPDF)
+
+### Activité 4 : Le tribunal 
+
+**Domaine :** Sécurité numérique 
+**Niveau :** 6e primaire et 1re secondaire 
+
+À travers un jeu de rôles, les élèves analysent différentes situations liées à la sécurité sur Internet. Ils apprennent à identifier les comportements à risque, à comprendre leurs conséquences et à proposer des solutions adaptées.
+
+📄 [Consulter le PDF](lienPDF)
+✏️ [Consulter la version modifiable](lienPDF)
 
 ---
 
@@ -47,12 +79,6 @@ Les activités sont destinées aux élèves de :
 
 ---
 
-## 👩‍🏫 À propos
-
-Ce site rassemble des ressources et des activités pédagogiques conçues pour accompagner les enseignants dans l'apprentissage du numérique.
-
-Chaque activité vise à proposer une approche concrète, participative et adaptée à l'âge des élèves.
 
 ---
 
-*Apprendre aujourd'hui, comprendre le numérique de demain ! 🚀*
