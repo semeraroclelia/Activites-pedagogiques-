@@ -1,28 +1,28 @@
 
 
-# 💻 NumériClasse
-### Apprendre, créer et explorer le monde numérique !
+# Activités pédagogiques :
+### Apprendre le numérique de manière ludique !
 
-Bienvenue sur **NumériClasse**, un espace dédié aux activités pédagogiques numériques pour les élèves de la **5e primaire à la 3e secondaire**.
+Bienvenue sur **ma page internet**, un espace dédié aux activités pédagogiques numériques pour les élèves de la **5e primaire à la 3e secondaire**.
 
 L'objectif est de permettre aux élèves de développer leurs compétences numériques à travers des activités variées, ludiques et interactives.
 
 ---
 
-## 🌟 Découvrir les activités
+## Découvrir les activités
 
-Les activités proposées permettent de découvrir différentes facettes du numérique.
+Les activités proposées permettent de découvrir différentes facettes du numérique :
 
 | Activité | Domaine | Niveau |
 |---|---|---|
-| 🔐 Les détectives du web | Sécurité numérique | À définir |
-| 🧩 Mission programmation | Programmation | À définir |
-| 🔎 Vrai ou faux ? | Recherche d'informations | À définir |
-| 🎨 Les créateurs du numérique | Création numérique | À définir |
+| Qui est l'imposteur ? | Compréhension et utilisation du vocabulaire de base | 1re secondaire |
+| Jeu des différences | Esprit critique et recherche Internet | 2ème secondaire |
+| Réalisation d'une vidéo pédagogique | Création de contenu | 5ème primaire |
+| Le tribunal | Sécurité numérique | 6ème primaire et 1er secondaire |
 
 ---
 
-## 📚 Les niveaux scolaires
+## Les niveaux scolaires
 
 Les activités sont destinées aux élèves de :
 
