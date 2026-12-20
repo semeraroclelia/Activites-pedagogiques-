@@ -72,7 +72,7 @@ Une activité de création numérique durant laquelle les élèves réalisent un
 
 À travers différentes mises en situation, les élèves apprennent à rédiger des prompts destinés à une intelligence artificielle. Ils testent leurs demandes, analysent les réponses obtenues et améliorent leurs formulations afin d'obtenir les résultats souhaités.
 
-📄 [Consulter le PDF]()
+📄 [Consulter le PDF](https://github.com/semeraroclelia/Activites-pedagogiques-/blob/main/Activité5.drawio.pdf)
 ✏️ [Consulter la version modifiable](lienPDF)
 
 ---
