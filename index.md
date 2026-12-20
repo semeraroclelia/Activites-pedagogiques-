@@ -63,7 +63,7 @@ Une activité de création numérique durant laquelle les élèves réalisent un
 À travers un jeu de rôles, les élèves analysent différentes situations liées à la sécurité sur Internet. Ils apprennent à identifier les comportements à risque, à comprendre leurs conséquences et à proposer des solutions adaptées.
 
 📄 [Consulter le PDF](https://github.com/semeraroclelia/Activites-pedagogiques-/blob/main/activité4.drawio.pdf)
-✏️ [Consulter la version modifiable]()
+✏️ [Consulter la version modifiable](https://github.com/semeraroclelia/Activites-pedagogiques-/blob/main/activité4.drawio)
 
 ### Activité 5 : Sauras-tu donner la bonne consigne ? 
 
