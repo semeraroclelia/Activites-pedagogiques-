@@ -63,9 +63,17 @@ Une activité de création numérique durant laquelle les élèves réalisent un
 À travers un jeu de rôles, les élèves analysent différentes situations liées à la sécurité sur Internet. Ils apprennent à identifier les comportements à risque, à comprendre leurs conséquences et à proposer des solutions adaptées.
 
 📄 [Consulter le PDF](https://github.com/semeraroclelia/Activites-pedagogiques-/blob/main/activité4.drawio.pdf)
+✏️ [Consulter la version modifiable]()
+
+### Activité 5 : Sauras-tu donner la bonne consigne ? 
+
+**Domaine :** Utilisation de l'intelligence artificielle 
+**Niveau :** 3e secondaire 
+
+À travers différentes mises en situation, les élèves apprennent à rédiger des prompts destinés à une intelligence artificielle. Ils testent leurs demandes, analysent les réponses obtenues et améliorent leurs formulations afin d'obtenir les résultats souhaités.
+
+📄 [Consulter le PDF]()
 ✏️ [Consulter la version modifiable](lienPDF)
-
-
 
 ---
 
@@ -76,9 +84,11 @@ Une activité de création numérique durant laquelle les élèves réalisent un
 - Développer leur culture numérique.
 - Utiliser les outils numériques de manière responsable.
 - Développer leur esprit critique face aux informations en ligne.
-- Découvrir les bases de la programmation.
 - Créer et communiquer à l'aide du numérique.
 - Adopter des comportements sécurisés sur Internet.
+- Apprendre à communiquer efficacement avec l'intelligence artificielle.
+- Utiliser l'intelligence artificielle de manière réfléchie et responsable. 
+
 
 ---
 
