@@ -5,21 +5,18 @@
 
 Bienvenue sur **ma page internet**, un espace dédié aux activités pédagogiques numériques pour les élèves de la **5e primaire à la 3e secondaire**.
 
-L'objectif est de permettre aux élèves de développer leurs compétences numériques à travers des activités variées, ludiques et interactives.
-
-
 ---
 
-## 🎯 Les objectifs du site
+## 🎯 Présentation du site et ses objectifs 
 
-Dans le cadre du cours de didactique du numérique : information et
-données, sécurité, j’ai eu l’occasion de réaliser plusieurs activités
-pédagogiques faisant appel au numérique et adaptées à diDérents niveaux
-d’enseignement. À travers ces diDérentes activités, les élèves seront
-amenés à découvrir de nouvelles notions, renforcer leurs connaissances ou
-encore à les synthétiser, le tout de manière ludique. Ce portfolio rassemble
-les diDérentes activités conçues, accompagnées du guide destiné à
+Je m'appelle Clélia et je suis actuellement étudiante en master en enseignement section 3, en mathématiques et numérique à la HELHa. Dans le cadre de ma formation, je suis amenée à réfléchir à la place du numérique dans les apprentissages et aux différentes manières de l'intégrer dans mes futures pratiques enseignantes.
+
+Dans le cadre du cours de didactique du numérique : information et données, sécurité, j’ai eu l’occasion de réaliser plusieurs activités pédagogiques faisant appel au numérique et adaptées à diDérents niveaux
+d’enseignement. À travers ces différentes activités, les élèves seront amenés à découvrir de nouvelles notions, renforcer leurs connaissances ou encore à les synthétiser, le tout de manière ludique. 
+
+Ce portfolio rassemble les différentes activités conçues, accompagnées du guide destiné à
 l’enseignant mais également du matériel nécessaire à leur réalisation.
+
 
 À travers les différentes activités, les élèves pourront :
 
