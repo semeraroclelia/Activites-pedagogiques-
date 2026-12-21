@@ -94,3 +94,4 @@ Bibliographie :
 - Microsog. (s. d.). Microso: Copilot. Consulté le 21 décembre 2026, sur
 hhps://copilot.microsog.com/ (pour reformuler mes idées)
 
+---
