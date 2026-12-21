@@ -90,7 +90,7 @@ Pour voir mon portfolio dans son ensemble :
 
 Bibliographie : 
 
-Vachaudez J. (2026). RM 1211 Didactique du numérique : information et données, sécurité [Support de cours] . HELHa
+- Vachaudez J. (2026). RM 1211 Didactique du numérique : information et données, sécurité [Support de cours] . HELHa
 - Microsog. (s. d.). Microso: Copilot. Consulté le 21 décembre 2026, sur
 hhps://copilot.microsog.com/ (pour reformuler mes idées)
 
