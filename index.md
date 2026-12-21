@@ -9,7 +9,7 @@ Bienvenue sur **ma page internet**, un espace dédié aux activités pédagogiqu
 
 ## 🎯 Présentation du site et ses objectifs 
 
-Je m'appelle Clélia et je suis actuellement étudiante en master en enseignement section 3, en mathématiques et numérique à la HELHa. Dans le cadre de ma formation, je suis amenée à réfléchir à la place du numérique dans les apprentissages et aux différentes manières de l'intégrer dans mes futures pratiques enseignantes.
+Je m'appelle Clélia et je suis actuellement étudiante en première année du master en enseignement section 3, en mathématiques et numérique à la HELHa. Dans le cadre de ma formation, je suis amenée à réfléchir à la place du numérique dans les apprentissages et aux différentes manières de l'intégrer dans mes futures pratiques enseignantes.
 
 Dans le cadre du cours de didactique du numérique : information et données, sécurité, j’ai eu l’occasion de réaliser plusieurs activités pédagogiques faisant appel au numérique et adaptées à diDérents niveaux
 d’enseignement. À travers ces différentes activités, les élèves seront amenés à découvrir de nouvelles notions, renforcer leurs connaissances ou encore à les synthétiser, le tout de manière ludique. 
