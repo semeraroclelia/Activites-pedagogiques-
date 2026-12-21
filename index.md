@@ -12,6 +12,15 @@ L'objectif est de permettre aux élèves de développer leurs compétences numé
 
 ## 🎯 Les objectifs du site
 
+Dans le cadre du cours de didactique du numérique : information et
+données, sécurité, j’ai eu l’occasion de réaliser plusieurs activités
+pédagogiques faisant appel au numérique et adaptées à diDérents niveaux
+d’enseignement. À travers ces diDérentes activités, les élèves seront
+amenés à découvrir de nouvelles notions, renforcer leurs connaissances ou
+encore à les synthétiser, le tout de manière ludique. Ce portfolio rassemble
+les diDérentes activités conçues, accompagnées du guide destiné à
+l’enseignant mais également du matériel nécessaire à leur réalisation.
+
 À travers les différentes activités, les élèves pourront :
 
 - Développer leur culture numérique.
@@ -20,6 +29,8 @@ L'objectif est de permettre aux élèves de développer leurs compétences numé
 - Découvrir les bases de la programmation.
 - Créer et communiquer à l'aide du numérique.
 - Adopter des comportements sécurisés sur Internet.
+
+
 
 ## Découvrir les activités
 
@@ -75,19 +86,14 @@ Une activité de création numérique durant laquelle les élèves réalisent un
 📄 [Consulter le PDF](https://github.com/semeraroclelia/Activites-pedagogiques-/blob/main/Activité5.drawio.pdf)
 ✏️ [Consulter la version modifiable](https://github.com/semeraroclelia/Activites-pedagogiques-/blob/main/Activité5.drawio)
 
+
+Pour voir mon portfolio dans son ensemble : 
+📄 [Consulter le PDF](https://api72.ilovepdf.com/v1/download/nvtjnd8rzkqv96cnrl3ldj54206j4vAAqjztwwf5gbdxrw8s7xx8jx6dy19f53scyl4w6htgy70mq85w8fhA2csj6kc6wt5mdx13tmbq89qty9zlpl75blm207Aczl4w0174tmvAdAftby2kzlw83A9gtc42d3zvkphA5qtjzz4hny8g9s5q)
+
+
 ---
 
-## 🎯 Les objectifs du site
 
-À travers les différentes activités, les élèves pourront :
-
-- Développer leur culture numérique.
-- Utiliser les outils numériques de manière responsable.
-- Développer leur esprit critique face aux informations en ligne.
-- Créer et communiquer à l'aide du numérique.
-- Adopter des comportements sécurisés sur Internet.
-- Apprendre à communiquer efficacement avec l'intelligence artificielle.
-- Utiliser l'intelligence artificielle de manière réfléchie et responsable. 
 
 
 ---
